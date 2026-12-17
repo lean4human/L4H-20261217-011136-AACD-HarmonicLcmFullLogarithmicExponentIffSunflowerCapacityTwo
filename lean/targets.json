@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011136-AACD-HarmonicLcmFullLogarithmicExponentIffSunflowerCapacityTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4f69fbe3929b8fdb8f9ed24dbaf044310769ec690945e2d3d840fd7abe5aec9e",
+      "source": {
+        "revision": "7f754f818478d72854b958c5fb575c8c0388debf",
+        "path": "README.md",
+        "sha256": "87b8fa999e183fb13adb8ce3813a5eee6219b2e789b99f7f78e8cceaefec813c",
+        "authors": [
+          "KoishiChan"
+        ],
+        "locator": "Erdős Problems discussion 856, post 2136 by KoishiChan, 10 December 2025 at 09:42. The exact capacity criterion and fixed-parameter scope are given in Tang and Zhang, Theorem 1.4.",
+        "prior_credit": "KoishiChan publicly proposed the equivalence. Quanyu Tang and Shengtong Zhang proved the equivalence for the Erdős–Szemerédi sunflower-free capacity in Theorem 1.4 and Section 5 of their December 2025 preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed integer $k\\ge 3$, the Erdős–Szemerédi sunflower conjecture fails at $k$ if and only if the largest admissible reciprocal sum has logarithmic exponent one. Precisely,\n$$\\mu_k^{\\mathrm S}=2\\quad\\Longleftrightarrow\\quad\n\\lim_{N\\to\\infty}\\frac{\\log f_k(N)}{\\log\\log N}=1.$$\nThe right-hand condition is the order $f_k(N)=(\\log N)^{1-o(1)}$ in the conjecture.",
+          "title": "Harmonic least common multiple avoidance and the Erdős–Szemerédi sunflower conjecture",
+          "value": "The formal statement links an extremal reciprocal sum of integers to the exponential growth rate of a finite set family. The limit records exactly the exponent compared in the conjecture."
+        },
+        "zh": {
+          "statement": "对每个固定整数 $k\\ge 3$，Erdős–Szemerédi 向日葵猜想在参数 $k$ 处不成立，当且仅当最大可行倒数和的对数幂指数为一。准确地说，\n$$\\mu_k^{\\mathrm S}=2\\quad\\Longleftrightarrow\\quad\n\\lim_{N\\to\\infty}\\frac{\\log f_k(N)}{\\log\\log N}=1.$$\n右边的条件就是猜想中的阶 $f_k(N)=(\\log N)^{1-o(1)}$。",
+          "title": "禁等最小公倍数构型的倒数和与 Erdős–Szemerédi 向日葵猜想",
+          "value": "形式化把整数集合的倒数和极值与有限集合族的指数增长率联系起来，并用极限明确猜想中所比较的对数幂指数。"
+        }
+      }
+    }
+  }
 }
